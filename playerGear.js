@@ -479,7 +479,7 @@ window.playerGear={
             },
             applyStats:function(stats,player){
                 
-                stats.gliderSpeed=18
+                stats.gliderSpeed=25
                 stats.gliderFall=-5
             },
             desc:'Floats much faster than the Parachute, allowing you to fly through the sky!<br><br>Press jump while in the air to open. ',
@@ -528,6 +528,39 @@ window.playerGear={
                 stats.whitePollen*=1.15
                 stats.redPollen*=1.15
                 stats.defense+=0.1
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('ignitePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('xFlamePassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                player.addEffect('gummyMorphPassive')
+                
+                
 
             },
             desc:'A hard hat that grants bonus pollen and helps prevent head injuries.<br><br>x1.15 pollen<br>+10% defense',
