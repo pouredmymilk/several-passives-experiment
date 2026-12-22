@@ -2676,7 +2676,7 @@ function BeeSwarmSimulator(DATA){
                     leftGuard:'crimsonGuard',
                     rightGuard:'cobaltGuard',
                     glider:'glider',
-                    supremeStarAmulet:'*2.5 capacityMultiplier,*1.5 convertRate,*1.1 redPollen,*1.1 bluePollen,*1.1 whitePollen,*1.6 bluePollen,+0.1 instantBlueConversion,+0.1 instantWhiteConversion,+0.1 instantRedConversion,+0.05 criticalChance,P popStarPassive,P starShowerPassive',
+                    supremeStarAmulet:'*2.5 capacityMultiplier,*1.5 convertRate,*1.1 redPollen,*1.1 bluePollen,*1.1 whitePollen,*1.6 bluePollen,+0.1 instantBlueConversion,+0.1 instantWhiteConversion,+0.1 instantRedConversion,+0.05 criticalChance,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P popStarPassive,P starShowerPassive', ,
                     sprinkler:'superSaturator',
                     beequips:[],
                 }
