@@ -2,7 +2,7 @@
 
 # Bee Swarm Simulator Ripoff Edition
 
-## [Game Webpage]pouredmymilk.github.io
+## [Game Webpage]pouredmymilk.github.io/several-passives-experiment
 
 An HTML remake of Bee Swarm Simulator, made with WebGL2 and JS. (now with Beesmas)
 
